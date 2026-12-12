@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>AI Product Audit Scorecard — Free Score, Full Report ₹2,999 | Ronee Medhi</title>
+<meta name="description" content="Score your AI product across user value, data & model quality, workflow, reliability, governance and commercial readiness. Get a free score summary in minutes, with an optional full audit report for ₹2,999.">
+<link rel="canonical" href="https://audit.productbyronee.me/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI Product Audit Scorecard — How ready is your AI product, really?">
+<meta property="og:description" content="24 scored questions, 6 categories, one honest score out of 100 — plus your top gaps and next actions. Free summary; full report ₹2,999.">
+<meta property="og:url" content="https://audit.productbyronee.me/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Product Audit Scorecard">
+<meta name="twitter:description" content="Score your AI product across 6 categories and get your top gaps and next actions. Free summary in minutes.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b3b39'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='%23e9a13b' font-family='sans-serif' font-weight='bold'%3EA%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"AI Product Audit Scorecard","url":"https://audit.productbyronee.me/","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":[{"@type":"Offer","name":"Free score summary","price":"0","priceCurrency":"INR"},{"@type":"Offer","name":"Full audit report","price":"2999","priceCurrency":"INR"}],"author":{"@type":"Person","name":"Ronee Medhi","url":"https://productbyronee.me"}}
+</script>
+<script>
+(function(){try{var t=localStorage.getItem("audit-theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}})();
+</script>
+<style>
+:root{--bg:#f4f6f5;--surface:#fff;--surface2:#eef2f0;--ink:#12211f;--muted:#54655f;--line:#d8e0dc;--teal:#0b3b39;--teal2:#0f6a5f;--mint:#dff0e6;--amber:#e9a13b;--amber-ink:#231603;--coral:#c84b31;--green:#1d7a55;--shadow:0 18px 45px rgba(11,59,57,.10);--radius:18px}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1514;--surface:#14201e;--surface2:#1a2926;--ink:#eef4f1;--muted:#a7b8b2;--line:#2a3d39;--teal:#0e2f2c;--teal2:#7fd1c0;--mint:#1d3a34;--coral:#ff9a7d;--green:#6fd3a3;--shadow:0 18px 45px rgba(0,0,0,.35)}}
+:root[data-theme="light"]{--bg:#f4f6f5;--surface:#fff;--surface2:#eef2f0;--ink:#12211f;--muted:#54655f;--line:#d8e0dc;--teal:#0b3b39;--teal2:#0f6a5f;--mint:#dff0e6;--coral:#c84b31;--green:#1d7a55;--shadow:0 18px 45px rgba(11,59,57,.10)}
+:root[data-theme="dark"]{--bg:#0c1514;--surface:#14201e;--surface2:#1a2926;--ink:#eef4f1;--muted:#a7b8b2;--line:#2a3d39;--teal:#0e2f2c;--teal2:#7fd1c0;--mint:#1d3a34;--coral:#ff9a7d;--green:#6fd3a3;--shadow:0 18px 45px rgba(0,0,0,.35)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+a{color:inherit}button,input,select,textarea{font:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:16px;padding:12px 0;flex-wrap:wrap}
+.brand{font-weight:900;text-decoration:none;font-size:1.02rem}.brand span{color:var(--teal2)}
+.nav nav{display:flex;gap:16px;margin-left:auto;flex-wrap:wrap}.nav nav a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.95rem}
+.theme-btn{min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font-weight:700}
+.hero{background:var(--teal);color:#eef6f2;overflow:hidden;position:relative}
+.hero::after{content:"";position:absolute;right:-150px;top:-150px;width:430px;height:430px;border-radius:50%;border:1px solid rgba(207,232,221,.25);box-shadow:0 0 0 55px rgba(207,232,221,.05),0 0 0 115px rgba(207,232,221,.04);pointer-events:none}
+.hero-in{position:relative;z-index:1;display:grid;gap:32px;padding:52px 0 48px}
+@media(min-width:920px){.hero-in{grid-template-columns:1.5fr .85fr;padding:72px 0 64px;gap:52px}}
+.eyebrow{font-family:ui-monospace,monospace;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#9fd8c6;margin:0 0 14px}
+h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.02;letter-spacing:-.02em;margin:0 0 16px;max-width:15ch}
+h1 .hl{color:var(--amber)}
+.lede{font-size:clamp(1.02rem,2.4vw,1.2rem);color:#cfe0da;max-width:56ch;margin:0 0 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;border:1px solid transparent;font-weight:750;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s;background:var(--surface2);color:var(--ink)}
+.btn:active{transform:translateY(1px)}
+.btn-amber{background:var(--amber);color:var(--amber-ink)}.btn-amber:hover{background:#f2b45c}
+.btn-ghost{background:transparent;color:#eef6f2;border-color:rgba(238,246,242,.45)}
+.btn-teal{background:var(--teal);color:#eef6f2}
+:root[data-theme="dark"] .btn-teal{background:#1d7a6b;color:#06231e}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn-teal{background:#1d7a6b;color:#06231e}}
+.btn-outline{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+.byline{display:flex;gap:14px;border-top:1px solid rgba(238,246,242,.18);padding-top:20px;max-width:640px}
+.avatar{flex:0 0 auto;width:46px;height:46px;border-radius:50%;background:var(--amber);color:var(--amber-ink);display:grid;place-items:center;font-weight:900}
+.byline p{margin:0;color:#cfe0da;font-size:.95rem}.byline strong{color:#fff}.byline a{color:#9fd8c6;font-weight:650}
+.hero-card{background:rgba(238,246,242,.07);border:1px solid rgba(238,246,242,.16);border-radius:var(--radius);padding:22px;align-self:start}
+.hero-card h2{font-size:1rem;margin:0 0 14px;color:#fff}
+.mini-bar{display:grid;grid-template-columns:1fr auto;gap:6px 12px;font-size:.88rem;color:#cfe0da;margin-bottom:12px}
+.mini-track{grid-column:1/-1;height:8px;border-radius:99px;background:rgba(238,246,242,.15);overflow:hidden}
+.mini-fill{height:100%;border-radius:99px;background:var(--amber)}
+.hero-note{font-size:.85rem;color:#a9c6bb;margin:14px 0 0}
+section{padding:48px 0}
+h2.sec{font-size:clamp(1.55rem,4vw,2.2rem);letter-spacing:-.015em;line-height:1.12;margin:0 0 10px}
+.sec-lede{color:var(--muted);max-width:66ch;margin:0 0 26px}
+.steps{display:grid;gap:14px}@media(min-width:820px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step,.panel,.price-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.step .num{font-family:ui-monospace,monospace;color:var(--teal2);font-weight:700;font-size:.85rem;letter-spacing:.1em}
+.step h3{margin:8px 0 6px}.step p{margin:0;color:var(--muted);font-size:.95rem}
+.layout{display:grid;gap:22px;align-items:start}
+@media(min-width:980px){.layout{grid-template-columns:1.55fr .9fr}.sticky{position:sticky;top:84px}}
+.meta-grid{display:grid;gap:12px;margin-bottom:8px}@media(min-width:640px){.meta-grid{grid-template-columns:1fr 1fr 1fr}}
+label.f{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px}
+input[type=text],input[type=email],select,textarea{width:100%;min-height:48px;padding:11px 13px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+.hint{color:var(--muted);font-size:.86rem}
+.progress-wrap{margin:18px 0 6px}
+.progress-track{height:12px;background:var(--surface2);border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--teal2),var(--amber));transition:width .3s}
+.progress-txt{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.9rem;color:var(--muted);margin-top:8px}
+.cat{border-top:1px solid var(--line);padding:24px 0 6px}
+.cat-head{display:flex;justify-content:space-between;gap:14px;align-items:baseline;flex-wrap:wrap}
+.cat-head h3{margin:0;font-size:1.18rem}.cat-score{font-family:ui-monospace,monospace;font-weight:700;color:var(--teal2)}
+.cat p.desc{color:var(--muted);margin:6px 0 14px;font-size:.95rem}
+.q{padding:14px 0;border-top:1px dashed var(--line)}
+.q:first-of-type{border-top:0}
+.q p{margin:0 0 10px;font-weight:600}
+.q.missing{background:color-mix(in srgb,var(--coral) 8%,transparent);border-radius:12px;padding-left:10px;padding-right:10px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.opt span{display:inline-flex;align-items:center;min-height:44px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:.9rem;font-weight:600;cursor:pointer}
+.opt input:checked+span{background:var(--teal);color:#eef6f2;border-color:var(--teal)}
+:root[data-theme="dark"] .opt input:checked+span{background:#1d7a6b;color:#06231e}
+.opt input:focus-visible+span{outline:3px solid var(--amber);outline-offset:2px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.msg{margin-top:14px;font-weight:650}.msg.err{color:var(--coral)}.msg.ok{color:var(--green)}
+.dial-wrap{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.dial{width:150px;height:150px;flex:0 0 auto}
+.dial-num{font-size:2.6rem;font-weight:900;line-height:1}
+.band{font-weight:850;font-size:1.15rem;margin:4px 0}
+.bar-row{margin:14px 0}.bar-top{display:flex;justify-content:space-between;gap:12px;font-size:.93rem;font-weight:650}
+.track{height:10px;background:var(--surface2);border-radius:99px;overflow:hidden;margin-top:6px}
+.fill{height:100%;border-radius:99px;background:var(--teal2);transition:width .4s}
+.fill.low{background:var(--coral)}.fill.mid{background:var(--amber)}.fill.high{background:var(--green)}
+ul.tight{margin:8px 0;padding-left:20px}ul.tight li{margin:6px 0}
+.tag{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--mint);font-size:.8rem;font-weight:750;margin:2px 4px 2px 0}
+.pricing{display:grid;gap:16px}@media(min-width:860px){.pricing{grid-template-columns:1fr 1.15fr}}
+.price{font-size:2.3rem;font-weight:900;line-height:1.1}.price small{font-size:1rem;color:var(--muted);font-weight:650}
+.price-card.featured{border:2px solid var(--amber);box-shadow:var(--shadow)}
+.pay-steps{counter-reset:pay;margin:14px 0;padding:0;list-style:none}
+.pay-steps li{counter-increment:pay;padding:10px 0 10px 44px;position:relative;border-top:1px dashed var(--line)}
+.pay-steps li::before{content:counter(pay);position:absolute;left:0;top:8px;width:30px;height:30px;border-radius:50%;background:var(--teal);color:#eef6f2;display:grid;place-items:center;font-weight:800;font-size:.9rem}
+code.note{display:block;background:var(--surface2);border:1px dashed var(--line);border-radius:12px;padding:12px;margin:10px 0;word-break:break-word;font-size:.9rem}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center}
+details p,details li{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--muted);font-size:.93rem}
+footer a{font-weight:650}
+@media(max-width:560px){.btn{width:100%}.ctas .btn,.actions .btn{flex:1 1 100%}.nav nav{display:none}}
+@media print{header,.hero .ctas,.actions,.no-print{display:none!important}body{background:#fff}section{padding:18px 0}.panel,.step,.price-card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#top">AI Product Audit <span>Scorecard</span></a>
+  <nav aria-label="Page">
+    <a href="#scorecard">Scorecard</a><a href="#results">Results</a><a href="#pricing">Full report</a><a href="#faq">FAQ</a><a href="#policies">Policies</a>
+  </nav>
+  <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle dark or light theme">◐ Theme</button>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap hero-in">
+  <div>
+    <p class="eyebrow">Free score · 24 questions · ~5 minutes</p>
+    <h1>How ready is your AI product, <span class="hl">really?</span></h1>
+    <p class="lede">Score your AI product across user value, data &amp; model quality, workflow, reliability, governance and commercial readiness. Get an honest score out of 100, your strongest areas, your priority gaps — and what to fix first.</p>
+    <div class="ctas">
+      <a class="btn btn-amber" href="#scorecard">Start the free audit →</a>
+      <a class="btn btn-ghost" href="#pricing">Full report — ₹2,999</a>
+    </div>
+    <div class="byline"><div class="avatar" aria-hidden="true">RM</div>
+      <p><strong>By Ronee Medhi</strong> — Head of Product / CPO, Nottingham MBA, 13+ years scaling SaaS and AI workflows. <a href="https://productbyronee.me">productbyronee.me</a> · <a href="https://www.linkedin.com/in/roneemedhi">LinkedIn</a></p>
+    </div>
+  </div>
+  <div class="hero-card" aria-label="Example category scores">
+    <h2>What you get, free</h2>
+    <div class="mini-bar"><span>Overall score / 100</span><strong>✓</strong><div class="mini-track"><div class="mini-fill" style="width:86%"></div></div></div>
+    <div class="mini-bar"><span>6 category scores</span><strong>✓</strong><div class="mini-track"><div class="mini-fill" style="width:72%"></div></div></div>
+    <div class="mini-bar"><span>Top strengths &amp; priority gaps</span><strong>✓</strong><div class="mini-track"><div class="mini-fill" style="width:64%"></div></div></div>
+    <div class="mini-bar"><span>Copy / download / print summary</span><strong>✓</strong><div class="mini-track"><div class="mini-fill" style="width:52%"></div></div></div>
+    <p class="hero-note">No sign-up. Your answers stay in your browser — nothing is uploaded.</p>
+  </div>
+</div></div>
+
+<section><div class="wrap">
+  <h2 class="sec">How it works</h2>
+  <p class="sec-lede">Answer honestly — “strong” means you have evidence, not just intent. Inflated answers only hide the gaps that cost you users, trust and revenue later.</p>
+  <div class="steps">
+    <div class="step"><span class="num">STEP 1</span><h3>Answer 24 questions</h3><p>Six categories, four questions each. Rate every item from “Not in place” to “Strong / evidenced”.</p></div>
+    <div class="step"><span class="num">STEP 2</span><h3>Get your free score</h3><p>An overall score, category breakdown, strengths, priority gaps and a focused next-actions list.</p></div>
+    <div class="step"><span class="num">STEP 3 · OPTIONAL</span><h3>Order the full report</h3><p>A detailed written audit with evidence gaps and a prioritised 30–60–90 day roadmap for ₹2,999.</p></div>
+  </div>
+</div></section>
+
+<section id="scorecard" style="padding-top:8px"><div class="wrap">
+  <h2 class="sec">The scorecard</h2>
+  <p class="sec-lede">Optional product details personalise your summary. Everything is stored only in this browser (localStorage) so you can leave and come back.</p>
+  <div class="layout">
+    <div class="panel">
+      <div class="meta-grid">
+        <div><label class="f" for="productName">Product name (optional)</label><input type="text" id="productName" placeholder="e.g. Acme AI Copilot" autocomplete="off"></div>
+        <div><label class="f" for="productType">Product type</label>
+          <select id="productType"><option>AI feature in an existing product</option><option>Standalone AI product</option><option>Internal AI tool / workflow</option><option>AI agent / automation</option><option>Still an idea / prototype</option></select></div>
+        <div><label class="f" for="productStage">Stage</label>
+          <select id="productStage"><option>Idea / prototype</option><option>MVP / pilot</option><option>Live with users</option><option>Scaling / enterprise</option></select></div>
+      </div>
+      <div class="progress-wrap" aria-live="polite">
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+        <div class="progress-txt"><span id="progressTxt">0 of 24 answered</span><span id="liveScore">Answer to see your live score</span></div>
+      </div>
+      <div id="categories"></div>
+      <div class="actions">
+        <button class="btn btn-amber" id="resultsBtn" type="button">See my results →</button>
+        <button class="btn btn-outline" id="sampleBtn" type="button">Try sample answers</button>
+        <button class="btn btn-outline" id="resetBtn" type="button">Reset</button>
+      </div>
+      <p class="msg" id="formMsg" role="status"></p>
+    </div>
+
+    <aside class="panel sticky" id="results" aria-live="polite">
+      <h2 style="margin-top:0;font-size:1.35rem">Your results</h2>
+      <div id="resultsEmpty">
+        <p class="hint">Complete all 24 questions and your score, category breakdown, strengths and priority gaps will appear here. You can also tap “Try sample answers” to preview the format.</p>
+        <p><span class="tag">0–39 Foundation gaps</span><span class="tag">40–59 Emerging</span><span class="tag">60–74 Developing</span><span class="tag">75–89 Strong</span><span class="tag">90–100 Exceptional</span></p>
+      </div>
+      <div id="resultsBody" hidden>
+        <div class="dial-wrap">
+          <svg class="dial" viewBox="0 0 120 120" role="img" aria-label="Overall score dial">
+            <circle cx="60" cy="60" r="52" fill="none" stroke="var(--surface2)" stroke-width="12"/>
+            <circle id="dialArc" cx="60" cy="60" r="52" fill="none" stroke="var(--amber)" stroke-width="12" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7" transform="rotate(-90 60 60)"/>
+            <text id="dialText" x="60" y="68" text-anchor="middle" font-size="30" font-weight="900" fill="var(--ink)">0</text>
+          </svg>
+          <div><div class="dial-num"><span id="overallScore">0</span><small style="font-size:1rem;color:var(--muted)"> / 100</small></div>
+          <p class="band" id="bandLabel"></p><p class="hint" id="bandText" style="margin:0"></p></div>
+        </div>
+        <div id="catBars"></div>
+        <h3>Strongest areas</h3><ul class="tight" id="strengths"></ul>
+        <h3>Priority gaps — fix these first</h3><ul class="tight" id="gaps"></ul>
+        <h3>Your next 30 days</h3><ol class="tight" id="next30"></ol>
+        <div class="actions no-print">
+          <button class="btn btn-teal" id="copyBtn" type="button">Copy free summary</button>
+          <button class="btn btn-outline" id="downloadBtn" type="button">Download .txt</button>
+          <button class="btn btn-outline" id="printBtn" type="button">Print</button>
+        </div>
+        <p class="msg" id="copyMsg" role="status"></p>
+        <p class="hint">This free summary is a self-assessment based on your answers. It is directional guidance, not a certification or a guarantee of any outcome.</p>
+      </div>
+    </aside>
+  </div>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+  <h2 class="sec">Free summary vs full audit report</h2>
+  <p class="sec-lede">The scorecard is free, forever. The full report is for teams who want an experienced product leader to go deeper than a self-score: what the evidence actually shows, what is missing, and in what order to fix it.</p>
+  <div class="pricing">
+    <div class="price-card">
+      <h3 style="margin-top:0">Free score summary</h3>
+      <p class="price">₹0</p>
+      <ul class="tight">
+        <li>Overall score out of 100 with readiness band</li>
+        <li>All 6 category scores</li>
+        <li>Strongest areas &amp; top priority gaps</li>
+        <li>Next-30-days focus list</li>
+        <li>Copy, download or print — no sign-up</li>
+      </ul>
+      <a class="btn btn-outline" href="#scorecard">Run the free audit</a>
+    </div>
+    <div class="price-card featured">
+      <h3 style="margin-top:0">Full audit report <span class="tag">Most useful</span></h3>
+      <p class="price">₹2,999 <small>one-time · US$299 international enquiry</small></p>
+      <ul class="tight">
+        <li>Detailed written findings across all 6 categories</li>
+        <li>Evidence gaps: what to prove, measure or document next</li>
+        <li>Prioritised 30–60–90 day roadmap (impact vs effort)</li>
+        <li>Key risks &amp; trust/governance issues to address before scale</li>
+        <li>One round of async follow-up questions by email</li>
+        <li>Target delivery: within 5 business days after payment is verified <em>and</em> your inputs are received</li>
+      </ul>
+      <h3>How to order (manual activation)</h3>
+      <ol class="pay-steps">
+        <li><strong>Complete the scorecard above</strong>, then fill in your name and email below so your enquiry note is generated.</li>
+        <li><strong>Copy the enquiry note</strong> and pay the <strong>exact amount — ₹2,999</strong> — at the Razorpay link below, pasting the note into the payment note/message field. Exact amount + note is how your payment is matched.</li>
+        <li><strong>Keep your payment reference.</strong> Your audit is activated only after payment verification — nothing unlocks instantly, and no report is started before verification.</li>
+        <li><strong>International (US$299):</strong> enquire first using the note below to confirm currency and the exact payable amount before paying. Do not pay a guessed converted amount.</li>
+      </ol>
+      <div class="meta-grid" style="grid-template-columns:1fr 1fr">
+        <div><label class="f" for="buyerName">Your name</label><input type="text" id="buyerName" placeholder="Full name" autocomplete="name"></div>
+        <div><label class="f" for="buyerEmail">Your email</label><input type="email" id="buyerEmail" placeholder="you@company.com" autocomplete="email"></div>
+      </div>
+      <label class="f" for="enquiryNote" style="margin-top:12px">Your payment / enquiry note (copy this exactly)</label>
+      <code class="note" id="enquiryNote">AI Product Audit Scorecard — Full Report | Name: — | Email: — | Product: — | Score: complete the scorecard</code>
+      <div class="actions" style="margin-top:8px">
+        <button class="btn btn-outline" id="copyNoteBtn" type="button">Copy enquiry note</button>
+        <a class="btn btn-amber" href="https://razorpay.me/@roneemedhilabs" target="_blank" rel="noopener">Pay ₹2,999 via Razorpay →</a>
+      </div>
+      <p class="msg" id="noteMsg" role="status"></p>
+      <p class="hint">Payment is accepted only via <strong>razorpay.me/@roneemedhilabs</strong>. If anyone asks you to pay anywhere else for this audit, do not pay. After paying, send your payment reference with the enquiry note via the contact route on <a href="https://productbyronee.me">productbyronee.me</a> so verification and activation can begin.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2 class="sec">Frequently asked questions</h2>
+  <details><summary>Is the free score accurate?</summary><p>It is only as honest as your answers. “Strong / evidenced” should mean you could show proof — metrics, evals, user evidence, documents — not just that the work is planned. Treat the score as a structured prompt for discussion, not a certification.</p></details>
+  <details><summary>What do you need from me for the full report?</summary><p>Your completed scorecard, a short description of the product and target user, links or screenshots you are comfortable sharing, and any metrics/evals you already track. Do not send passwords, API keys, customer personal data or other secrets — they are never needed for this audit.</p></details>
+  <details><summary>How and when is the full report delivered?</summary><p>As a written report sent to the email in your enquiry note, targeted within 5 business days after both payment verification and receipt of your inputs. If inputs are incomplete, the clock starts when they are complete.</p></details>
+  <details><summary>Can I pay from outside India?</summary><p>Yes — the international price is US$299. Enquire first with your enquiry note so the exact payable amount and currency are confirmed before you pay via the same Razorpay link. Please do not pay an estimated conversion.</p></details>
+  <details><summary>Do you guarantee results?</summary><p>No. The audit gives structured findings and recommendations based on the information you provide. It cannot guarantee revenue, funding, user growth, compliance approval or any other outcome — those depend on your market, team and execution.</p></details>
+</div></section>
+
+<section id="policies"><div class="wrap">
+  <h2 class="sec">Policies</h2>
+  <details open><summary>Privacy</summary><p>This page is a static site with no account and no analytics form. Your scorecard answers and product details are stored only in your own browser (localStorage) and are not transmitted to us. Information you choose to include in a payment/enquire note (name, email, product, score) is used only to verify payment, deliver the audit and reply to you. Never include passwords, one-time codes, API keys or customer personal data in any note or email.</p></details>
+  <details><summary>Terms of service</summary><p>The free scorecard is provided as-is for general information. The paid full report is a professional advisory deliverable based on the inputs you supply; you are responsible for decisions taken from it. One purchase covers one product audit and one round of async follow-up questions. Redistribution or resale of the report is not permitted; internal sharing within your organisation is fine.</p></details>
+  <details><summary>Refunds &amp; cancellation</summary><p>If you pay but the audit has not yet started, you may request a full refund. Once work on your report has begun, refunds are not available because the time has been spent, but if the delivered report contains a material error, it will be corrected. Duplicate or wrong-amount payments will be refunded or adjusted after verification. Refunds are returned via the original payment method where Razorpay supports it; bank timelines vary.</p></details>
+  <details><summary>No outcome guarantees</summary><p>Scores, bands and recommendations are professional judgement, not promises. No guarantee is made or implied regarding revenue, growth, funding, hiring, compliance, security certification or product success.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p><strong>AI Product Audit Scorecard</strong> by Ronee Medhi · <a href="https://productbyronee.me">productbyronee.me</a> · <a href="https://www.linkedin.com/in/roneemedhi">LinkedIn</a> · <a href="#pricing">Full report ₹2,999</a></p>
+  <p>Free summary is a self-assessment. Paid audit activation happens only after payment verification. No outcome guarantees.</p>
+</div></footer>
+
+<script>
+"use strict";
+var SCALE=["Not in place","Ad hoc","Partial","Mostly in place","Strong / evidenced"];
+var CATEGORIES=[
+ {id:"value",name:"Problem & User Value",desc:"Is this solving a real, valuable problem for a defined user — with evidence?",
+  qs:["The target user and the painful problem are clearly defined and validated with real users.",
+      "You can state the user outcome the AI improves, and how you measure it.",
+      "Users choose the AI path over the old way without being forced or bribed.",
+      "You know which use cases the AI should NOT handle, and it declines or hands off gracefully."],
+  fix:"Interview 5 target users, write the one outcome metric the AI must move, and list explicit non-goals / hand-off cases."},
+ {id:"data",name:"Data & Model Quality",desc:"Can you prove the model is good enough — and keep proving it as things change?",
+  qs:["You have a representative evaluation set (real inputs, expected outputs) that you re-run on changes.",
+      "Quality is measured per important segment/use case, not just as one average.",
+      "Training/retrieval data sources are known, permitted and kept fresh.",
+      "Hallucination / wrong-answer rates are measured and within a limit you have set."],
+  fix:"Build a 50–100 case eval set from real inputs, set a pass threshold, and re-run it before every model or prompt change."},
+ {id:"workflow",name:"Workflow & UX",desc:"Does the AI fit how people actually work, with the right level of human control?",
+  qs:["The AI is embedded in the user's existing workflow, not a separate destination they must remember.",
+      "Users can review, edit, undo or override AI output easily.",
+      "Confidence, sources or reasoning are shown where the stakes require trust.",
+      "Empty, loading, error and low-confidence states are designed — not afterthoughts."],
+  fix:"Map the end-to-end workflow, add review/undo where output matters, and design the low-confidence and error states."},
+ {id:"delivery",name:"Delivery & Reliability",desc:"Will it stay fast, available and affordable as usage grows?",
+  qs:["Latency and uptime are measured, with targets appropriate to the use case.",
+      "There is a fallback (smaller model, cached answer, human path) when the AI provider fails.",
+      "Cost per request / per user is tracked and unit economics work at expected scale.",
+      "Prompts, models and changes are versioned, tested and can be rolled back."],
+  fix:"Instrument latency, error rate and cost per request; add a provider-failure fallback and version every prompt/model change."},
+ {id:"governance",name:"Governance, Risk & Trust",desc:"Are privacy, safety and accountability handled before a customer or regulator asks?",
+  qs:["You know what user data is sent to which AI provider, under what terms, and users are told.",
+      "Sensitive data is minimised/redacted and retention/deletion rules are defined.",
+      "Abuse, prompt-injection and harmful-output risks have been tested and mitigated.",
+      "A named owner is accountable for AI quality, incidents and user complaints."],
+  fix:"Document data flows and provider terms, minimise sensitive data, red-team the top abuse cases, and name an accountable owner."},
+ {id:"commercial",name:"Commercial & Growth",desc:"Can this make or save money, and can you sell and support it?",
+  qs:["Pricing/packaging reflects the value delivered and covers AI costs with margin.",
+      "You can demo the value in under 2 minutes with a believable before/after.",
+      "Sales/support have answers for accuracy, privacy and 'what if it's wrong?' questions.",
+      "Adoption, retention and expansion of the AI feature are tracked separately."],
+  fix:"Check unit economics at real usage, build a 2-minute before/after demo, and track AI adoption and retention separately."}
+];
+function computeScores(answers){
+  var cats=CATEGORIES.map(function(c,ci){
+    var sum=0,n=0;
+    c.qs.forEach(function(_,qi){var v=answers[ci+"-"+qi];if(typeof v==="number"){sum+=v;n++;}});
+    return {id:c.id,name:c.name,answered:n,total:c.qs.length,score:n?Math.round(sum/(c.qs.length*4)*100):0,raw:sum};
+  });
+  var answered=cats.reduce(function(a,c){return a+c.answered;},0);
+  var totalQ=CATEGORIES.reduce(function(a,c){return a+c.qs.length;},0);
+  var raw=cats.reduce(function(a,c){return a+c.raw;},0);
+  var overall=answered?Math.round(raw/(totalQ*4)*100):0;
+  var sorted=cats.slice().sort(function(a,b){return b.score-a.score;});
+  return {overall:overall,answered:answered,total:totalQ,categories:cats,
+    strengths:sorted.slice(0,2),gaps:sorted.slice(-3).reverse(),band:bandFor(overall)};
+}
+function bandFor(s){
+  if(s>=90)return{label:"Exceptional",text:"Rare air. Keep evidencing quality and watch for complacency as you scale."};
+  if(s>=75)return{label:"Strong",text:"A credible, well-run AI product. Close the remaining gaps before they become scale problems."};
+  if(s>=60)return{label:"Developing",text:"Real foundations, real gaps. Prioritise the weakest categories before adding features."};
+  if(s>=40)return{label:"Emerging",text:"Promise, but proof is thin. Focus on evidence: users, evals and unit economics."};
+  return{label:"Foundation gaps",text:"High risk of building on sand. Fix problem, data and governance basics before scaling spend."};
+}
+if(typeof module!=="undefined"&&module.exports){module.exports={CATEGORIES:CATEGORIES,SCALE:SCALE,computeScores:computeScores,bandFor:bandFor};}
+
+if(typeof document!=="undefined"){
+var $=function(id){return document.getElementById(id);};
+var answers={};
+try{answers=JSON.parse(localStorage.getItem("audit-answers")||"{}");}catch(e){answers={};}
+
+/* Theme */
+$("themeBtn").addEventListener("click",function(){
+  var cur=document.documentElement.dataset.theme;
+  if(!cur)cur=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";
+  var next=cur==="dark"?"light":"dark";
+  document.documentElement.dataset.theme=next;
+  try{localStorage.setItem("audit-theme",next);}catch(e){}
+});
+
+/* Build questionnaire */
+var catsEl=$("categories");
+CATEGORIES.forEach(function(c,ci){
+  var sec=document.createElement("div");sec.className="cat";
+  var head='<div class="cat-head"><h3>'+(ci+1)+". "+c.name+'</h3><span class="cat-score" id="catScore-'+ci+'">—</span></div><p class="desc">'+c.desc+"</p>";
+  sec.innerHTML=head;
+  c.qs.forEach(function(q,qi){
+    var key=ci+"-"+qi;
+    var div=document.createElement("div");div.className="q";div.id="q-"+key;
+    var opts=SCALE.map(function(label,v){
+      return '<label class="opt"><input type="radio" name="q-'+key+'" value="'+v+'"'+(answers[key]===v?" checked":"")+'><span>'+v+" · "+label+"</span></label>";
+    }).join("");
+    div.innerHTML="<p>"+q+'</p><div class="opts" role="radiogroup" aria-label="'+c.name+" question "+(qi+1)+'">'+opts+"</div>";
+    sec.appendChild(div);
+  });
+  catsEl.appendChild(sec);
+});
+catsEl.addEventListener("change",function(e){
+  if(e.target.type!=="radio")return;
+  var key=e.target.name.slice(2);
+  answers[key]=parseInt(e.target.value,10);
+  var qEl=$("q-"+key);if(qEl)qEl.classList.remove("missing");
+  save();update();
+});
+function save(){try{localStorage.setItem("audit-answers",JSON.stringify(answers));
+  localStorage.setItem("audit-meta",JSON.stringify({name:$("productName").value,type:$("productType").value,stage:$("productStage").value}));}catch(e){}}
+try{var meta=JSON.parse(localStorage.getItem("audit-meta")||"null");
+  if(meta){$("productName").value=meta.name||"";if(meta.type)$("productType").value=meta.type;if(meta.stage)$("productStage").value=meta.stage;}}catch(e){}
+["productName","productType","productStage"].forEach(function(id){$(id).addEventListener("input",function(){save();updateNote();});});
+
+function summaryText(r){
+  var name=$("productName").value.trim()||"My AI product";
+  var lines=["AI PRODUCT AUDIT SCORECARD — FREE SUMMARY","Product: "+name+" ("+$("productType").value+", "+$("productStage").value+")",
+    "Overall score: "+r.overall+"/100 — "+r.band.label,"","Category scores:"];
+  r.categories.forEach(function(c){lines.push("- "+c.name+": "+c.score+"/100");});
+  lines.push("","Strongest areas: "+r.strengths.map(function(c){return c.name+" ("+c.score+")";}).join(", "));
+  lines.push("Priority gaps: "+r.gaps.map(function(c){return c.name+" ("+c.score+")";}).join(", "));
+  lines.push("","Next 30 days:");
+  r.gaps.forEach(function(c,i){var cat=CATEGORIES.filter(function(x){return x.id===c.id;})[0];lines.push((i+1)+". "+c.name+": "+cat.fix);});
+  lines.push("","Self-assessment via audit.productbyronee.me — directional guidance, no outcome guarantees.");
+  lines.push("Full audit report (₹2,999 / US$299 international): https://razorpay.me/@roneemedhilabs — exact amount + enquiry note; activation after verification.");
+  return lines.join("\n");
+}
+function update(){
+  var r=computeScores(answers);
+  $("progressFill").style.width=(r.answered/r.total*100)+"%";
+  $("progressTxt").textContent=r.answered+" of "+r.total+" answered";
+  $("liveScore").textContent=r.answered?("Live score: "+r.overall+"/100 ("+r.band.label+")"):"Answer to see your live score";
+  r.categories.forEach(function(c,i){$("catScore-"+i).textContent=c.answered?c.score+"/100":"—";});
+  if(r.answered===r.total){renderResults(r);}else{$("resultsBody").hidden=true;$("resultsEmpty").hidden=false;}
+  updateNote(r);
+  return r;
+}
+function renderResults(r){
+  $("resultsEmpty").hidden=true;$("resultsBody").hidden=false;
+  $("overallScore").textContent=r.overall;$("dialText").textContent=r.overall;
+  $("dialArc").style.strokeDashoffset=(326.7*(1-r.overall/100)).toFixed(1);
+  $("bandLabel").textContent=r.band.label;$("bandText").textContent=r.band.text;
+  $("catBars").innerHTML=r.categories.map(function(c){
+    var cls=c.score<45?"low":(c.score<70?"mid":"high");
+    return '<div class="bar-row"><div class="bar-top"><span>'+c.name+'</span><span>'+c.score+'/100</span></div><div class="track"><div class="fill '+cls+'" style="width:'+c.score+'%"></div></div></div>';
+  }).join("");
+  $("strengths").innerHTML=r.strengths.map(function(c){return "<li><strong>"+c.name+"</strong> — "+c.score+"/100. Keep the evidence current as you scale.</li>";}).join("");
+  $("gaps").innerHTML=r.gaps.map(function(c){var cat=CATEGORIES.filter(function(x){return x.id===c.id;})[0];
+    return "<li><strong>"+c.name+"</strong> — "+c.score+"/100. "+cat.fix+"</li>";}).join("");
+  $("next30").innerHTML=r.gaps.map(function(c){var cat=CATEGORIES.filter(function(x){return x.id===c.id;})[0];
+    return "<li><strong>Week focus — "+c.name+":</strong> "+cat.fix+"</li>";}).join("");
+}
+$("resultsBtn").addEventListener("click",function(){
+  var r=computeScores(answers),msg=$("formMsg");
+  if(r.answered<r.total){
+    msg.className="msg err";msg.textContent="Please answer all "+r.total+" questions ("+(r.total-r.answered)+" remaining) for an accurate score.";
+    for(var ci=0;ci<CATEGORIES.length;ci++){for(var qi=0;qi<4;qi++){var key=ci+"-"+qi;
+      if(typeof answers[key]!=="number"){var el=$("q-"+key);el.classList.add("missing");el.scrollIntoView({behavior:"smooth",block:"center"});ci=CATEGORIES.length;break;}}}
+    return;
+  }
+  msg.className="msg ok";msg.textContent="Done — your score is "+r.overall+"/100 ("+r.band.label+"). See your results and free summary.";
+  renderResults(r);$("results").scrollIntoView({behavior:"smooth",block:"start"});
+});
+$("sampleBtn").addEventListener("click",function(){
+  var sample=[3,2,2,1, 2,1,3,1, 3,3,2,2, 2,1,2,3, 1,2,1,2, 2,3,1,1],i=0;
+  CATEGORIES.forEach(function(c,ci){c.qs.forEach(function(_,qi){answers[ci+"-"+qi]=sample[i++];});});
+  document.querySelectorAll('#categories input[type="radio"]').forEach(function(inp){
+    inp.checked=answers[inp.name.slice(2)]===parseInt(inp.value,10);});
+  save();var r=update();
+  $("formMsg").className="msg ok";$("formMsg").textContent="Sample answers loaded — score "+r.overall+"/100. Replace them with your real answers.";
+  $("results").scrollIntoView({behavior:"smooth",block:"start"});
+});
+$("resetBtn").addEventListener("click",function(){
+  answers={};document.querySelectorAll('#categories input[type="radio"]').forEach(function(i){i.checked=false;});
+  document.querySelectorAll(".q.missing").forEach(function(el){el.classList.remove("missing");});
+  save();update();$("formMsg").textContent="";
+});
+function copyText(text,msgEl,okText){
+  function done(){msgEl.className="msg ok";msgEl.textContent=okText;}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){fallback();});}
+  else fallback();
+  function fallback(){var ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();
+    try{document.execCommand("copy");done();}catch(e){msgEl.className="msg err";msgEl.textContent="Copy failed — select the text manually.";}
+    document.body.removeChild(ta);}
+}
+$("copyBtn").addEventListener("click",function(){copyText(summaryText(computeScores(answers)),$("copyMsg"),"Free summary copied — paste it anywhere.");});
+$("downloadBtn").addEventListener("click",function(){
+  var blob=new Blob([summaryText(computeScores(answers))],{type:"text/plain"});
+  var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="ai-product-audit-summary.txt";a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+});
+$("printBtn").addEventListener("click",function(){window.print();});
+
+/* Enquiry note */
+function updateNote(r){
+  r=r||computeScores(answers);
+  var name=$("buyerName").value.trim()||"—",email=$("buyerEmail").value.trim()||"—";
+  var product=$("productName").value.trim()||"—";
+  var score=r.answered===r.total?(r.overall+"/100 ("+r.band.label+")"):"complete the scorecard";
+  $("enquiryNote").textContent="AI Product Audit Scorecard — Full Report | Name: "+name+" | Email: "+email+" | Product: "+product+" | Score: "+score;
+}
+["buyerName","buyerEmail"].forEach(function(id){$(id).addEventListener("input",function(){updateNote();});});
+$("copyNoteBtn").addEventListener("click",function(){
+  var email=$("buyerEmail").value.trim();
+  if(email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){$("noteMsg").className="msg err";$("noteMsg").textContent="That email looks incomplete — check it so your report can reach you.";return;}
+  copyText($("enquiryNote").textContent,$("noteMsg"),"Enquiry note copied. Paste it into the Razorpay payment note with the exact amount ₹2,999.");
+});
+update();
+}
+</script>
+</body>
+</html>
