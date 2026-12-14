@@ -300,6 +300,7 @@ footer a{font-weight:650}
   <p>Free summary is a self-assessment. Paid audit activation happens only after payment verification. No outcome guarantees.</p>
 </div></footer>
 
+<script src="https://auth.productbyronee.me/admin-check.js"></script>
 <script>
 "use strict";
 var SCALE=["Not in place","Ad hoc","Partial","Mostly in place","Strong / evidenced"];
@@ -503,6 +504,9 @@ $("copyNoteBtn").addEventListener("click",function(){
 });
 update();
 }
+
+/* Admin access (shared auth): full access, no payment. */
+(function(){function adminUnlock(){document.documentElement.classList.add('admin-full-access');}window.addEventListener('admin-unlocked',adminUnlock);if(window.__adminReady)window.__adminReady.then(function(a){if(a)adminUnlock();});})();
 </script>
 </body>
 </html>
