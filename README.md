@@ -1,23 +1,18 @@
 # AI Product Audit Scorecard
 
-> Assess AI product readiness, user value, and risk with a practical product audit scorecard.
-
-🚀 **Live Interactive Demo:** [Launch App](https://productbyronee.me)  
+🚀 **Live Production App:** [https://audit.productbyronee.me](https://audit.productbyronee.me)
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
----
+Live: https://audit.productbyronee.me
 
-## Overview
+Static website deployed on Cloudflare Pages. Payments via Razorpay payment link; activation after payment verification.
 
-**AI Product Audit Scorecard** is an interactive web application designed to support the workflow described above.
+## Repository Structure
 
-## Key Capabilities
+- Source code is organised in this repository (`src/` where applicable, otherwise the static site entry point).
+- `tests/` — smoke tests (`node tests/smoke.test.mjs`).
+- `.github/` — issue/pull-request templates, CODEOWNERS and CI workflow.
 
-- **Focused Workflow:** Review AI product readiness and user value.
-- **Useful Decisions:** Assess product risks and governance considerations.
-- **Practical Outcomes:** Turn scorecard findings into focused improvement priorities.
+## Contributing, Security and Changelog
 
-## Tech Stack
-
-- **Frontend:** HTML, CSS, JavaScript
-- **Architecture:** Rapid AI-native 0→1 prototype built by **Ronee Medhi**
+See [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), [SECURITY.md](SECURITY.md) and [CHANGELOG.md](CHANGELOG.md). Never commit secrets, API keys or personal information; use `.env.example` placeholders only.
