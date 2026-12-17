@@ -126,7 +126,26 @@ footer a{font-weight:650}
 @media(max-width:560px){.btn{width:100%}.ctas .btn,.actions .btn{flex:1 1 100%}.nav nav{display:none}}
 @media print{header,.hero .ctas,.actions,.no-print{display:none!important}body{background:#fff}section{padding:18px 0}.panel,.step,.price-card{break-inside:avoid}}
 </style>
-</head>
+<style id="redesign-e">/* Batch E Clinical Radar — original */
+ :root{--re-bg:#062b29;--re-panel:#0b3b39;--re-ink:#f2fbf7;--re-mut:#b7d8cf;--re-a:#e9a13b;--re-b:#2dd4bf;--re-line:#1d5a55}
+ [data-theme="light"]{--re-bg:#f4f1e6;--re-panel:#fffdf4;--re-ink:#12312e;--re-mut:#5a6d66;--re-a:#b45309;--re-b:#0f766e;--re-line:#ddd3b8}
+ body{background:radial-gradient(700px 420px at 10% 0,color-mix(in srgb,var(--re-b) 20%,transparent),transparent 60%),repeating-linear-gradient(0deg,transparent 0 31px,color-mix(in srgb,var(--re-line) 35%,transparent) 31px 32px),var(--re-bg)!important;color:var(--re-ink)!important}
+ h1{font-size:clamp(2.3rem,6.5vw,4.4rem)!important;line-height:1.02!important;letter-spacing:-.04em}.hl{color:var(--re-a)!important}
+ .eyebrow{letter-spacing:.2em;text-transform:uppercase;color:var(--re-a)!important;font-weight:800}
+ .card,.band,.cat-head{background:var(--re-panel)!important;border:1px solid var(--re-line)!important;border-radius:20px!important;transition:transform .25s,box-shadow .25s}
+ .card:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(0,0,0,.2)}
+ .btn{border-radius:14px!important;transition:transform .2s}.btn:hover{transform:translateY(-2px) rotate(-.4deg)}
+ .btn-amber{background:var(--re-a)!important;color:#231400!important}.dial-num{color:var(--re-a)!important}
+ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid var(--re-a)!important;outline-offset:3px}
+ 
+.re-art{margin:1.6rem 0;max-width:680px;color:var(--re-ink);animation:reIn .7s ease both}
+.re-art svg{width:100%;height:auto;display:block}
+.re-art figcaption{font-size:.86rem;color:var(--re-mut);margin-top:.45rem;font-style:italic}
+@keyframes reIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(max-width:640px){.re-art{margin:1.1rem 0}h1{max-width:none}}
+@media(prefers-reduced-motion:reduce){.re-art{animation:none}*{transition:none!important;scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+</style></head>
 <body>
 <header><div class="wrap nav">
   <a class="brand" href="#top">AI Product Audit <span>Scorecard</span></a>
@@ -140,7 +159,7 @@ footer a{font-weight:650}
 <div class="hero"><div class="wrap hero-in">
   <div>
     <p class="eyebrow">Free score · 24 questions · ~5 minutes</p>
-    <h1>How ready is your AI product, <span class="hl">really?</span></h1>
+    <h1>How ready is your AI product, <span class="hl">really?</span></h1><figure class="re-art" aria-hidden="true"><svg viewBox="0 0 640 320"><g transform="translate(320 160)"><polygon points="0,-125 108,-62 108,62 0,125 -108,62 -108,-62" fill="none" stroke="currentColor" opacity=".35" stroke-width="2"/><polygon points="0,-88 76,-44 76,44 0,88 -76,44 -76,-44" fill="none" stroke="currentColor" opacity=".22"/><polygon points="0,-48 42,-24 42,24 0,48 -42,24 -42,-24" fill="none" stroke="currentColor" opacity=".16"/><polygon points="0,-105 88,-30 70,58 -18,108 -92,38 -70,-70" fill="#e9a13b" opacity=".28" stroke="#e9a13b" stroke-width="5" stroke-linejoin="round"/><g fill="#2dd4bf"><circle cx="0" cy="-105" r="9"/><circle cx="88" cy="-30" r="9"/><circle cx="70" cy="58" r="9"/><circle cx="-18" cy="108" r="9"/><circle cx="-92" cy="38" r="9"/><circle cx="-70" cy="-70" r="9"/></g><circle r="34" fill="none" stroke="#e9a13b" stroke-width="3" stroke-dasharray="6 7"/><text y="8" text-anchor="middle" font-size="26" font-weight="800" fill="currentColor">/100</text></g><g font-size="15" font-family="monospace" fill="currentColor"><text x="285" y="24">VALUE</text><text x="480" y="120">DATA</text><text x="455" y="270">COMMERCIAL</text><text x="250" y="308">GOVERNANCE</text><text x="55" y="270">RELIABILITY</text><text x="70" y="105">WORKFLOW</text></g></svg><figcaption>Six lenses, one honest readiness radar.</figcaption></figure>
     <p class="lede">Score your AI product across user value, data &amp; model quality, workflow, reliability, governance and commercial readiness. Get an honest score out of 100, your strongest areas, your priority gaps — and what to fix first.</p>
     <div class="ctas">
       <a class="btn btn-amber" href="#scorecard">Start the free audit →</a>
@@ -300,7 +319,6 @@ footer a{font-weight:650}
   <p>Free summary is a self-assessment. Paid audit activation happens only after payment verification. No outcome guarantees.</p>
 </div></footer>
 
-<script src="https://auth.productbyronee.me/admin-check.js"></script>
 <script>
 "use strict";
 var SCALE=["Not in place","Ad hoc","Partial","Mostly in place","Strong / evidenced"];
@@ -504,9 +522,6 @@ $("copyNoteBtn").addEventListener("click",function(){
 });
 update();
 }
-
-/* Admin access (shared auth): full access, no payment. */
-(function(){function adminUnlock(){document.documentElement.classList.add('admin-full-access');}window.addEventListener('admin-unlocked',adminUnlock);if(window.__adminReady)window.__adminReady.then(function(a){if(a)adminUnlock();});})();
 </script>
 </body>
 </html>
