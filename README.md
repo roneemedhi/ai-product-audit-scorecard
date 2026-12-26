@@ -20,3 +20,22 @@ Paid options are enquiry only until fixed payment links are verified:
 
 Free mode is unchanged. Existing buyers keep their existing entitlement / activation code where the app has one; do not delete entitlements.
 Local patch only: not deployed, committed or pushed.
+
+
+## Quickstart
+
+There is no build step. Clone the repository and open `index.html` in a browser, or serve the repository root with any static file server, for example:
+
+```bash
+npx --yes serve .
+```
+
+Answers stay in your browser (localStorage); there is no backend and no sign-up.
+
+## Contributing
+
+Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md) before opening an issue or pull request. Questions and feature ideas belong in Discussions; bugs belong in Issues with steps to reproduce.
+
+## Licence
+
+MIT — see [LICENSE](LICENSE).
