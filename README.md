@@ -7,6 +7,8 @@ This scorecard asks 24 honest questions across those six lenses and turns your a
 🚀 **Live Interactive Demo:** [Launch App](https://audit.productbyronee.me)  
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
+If this helps your work, a star helps other builders find it.
+
 ![AI Product Audit Scorecard home page, how ready is your AI product, really, with a six lens readiness radar](docs/preview-desktop.jpg)
 
 ## Who it is for
