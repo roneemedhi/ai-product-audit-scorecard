@@ -11,6 +11,8 @@ If this helps your work, a star helps other builders find it.
 
 ![AI Product Audit Scorecard home page, how ready is your AI product, really, with a six lens readiness radar](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Who it is for
 
 Founders, product leaders and teams shipping an AI feature, agent or standalone product who want a clear view of readiness before they scale it.
