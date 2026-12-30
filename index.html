@@ -27,7 +27,11 @@
 @media(prefers-color-scheme:dark){:root{--bg:#0c1514;--surface:#14201e;--surface2:#1a2926;--ink:#eef4f1;--muted:#a7b8b2;--line:#2a3d39;--teal:#0e2f2c;--teal2:#7fd1c0;--mint:#1d3a34;--coral:#ff9a7d;--green:#6fd3a3;--shadow:0 18px 45px rgba(0,0,0,.35)}}
 :root[data-theme="light"]{--bg:#f4f6f5;--surface:#fff;--surface2:#eef2f0;--ink:#12211f;--muted:#54655f;--line:#d8e0dc;--teal:#0b3b39;--teal2:#0f6a5f;--mint:#dff0e6;--coral:#c84b31;--green:#1d7a55;--shadow:0 18px 45px rgba(11,59,57,.10)}
 :root[data-theme="dark"]{--bg:#0c1514;--surface:#14201e;--surface2:#1a2926;--ink:#eef4f1;--muted:#a7b8b2;--line:#2a3d39;--teal:#0e2f2c;--teal2:#7fd1c0;--mint:#1d3a34;--coral:#ff9a7d;--green:#6fd3a3;--shadow:0 18px 45px rgba(0,0,0,.35)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
+*{box-sizing:border-box} .btn-amber{color:#fff!important}
+ [data-theme="dark"] .btn-amber{color:#231400!important}
+ @media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn-amber{color:#231400!important}}
+ .hero .btn-amber{color:#231400!important}
+html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
 a{color:inherit}button,input,select,textarea{font:inherit}
@@ -35,14 +39,14 @@ a{color:inherit}button,input,select,textarea{font:inherit}
 .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
 :focus-visible{outline:3px solid var(--amber);outline-offset:2px}
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;gap:16px;padding:12px 0;flex-wrap:wrap}
+.nav{display:flex;align-items:center;gap:16px;padding:12px 20px;flex-wrap:wrap}
 .brand{font-weight:900;text-decoration:none;font-size:1.02rem}.brand span{color:var(--teal2)}
 .nav nav{display:flex;gap:16px;margin-left:auto;flex-wrap:wrap}.nav nav a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.95rem}
 .theme-btn{min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font-weight:700}
 .hero{background:var(--teal);color:#eef6f2;overflow:hidden;position:relative}
 .hero::after{content:"";position:absolute;right:-150px;top:-150px;width:430px;height:430px;border-radius:50%;border:1px solid rgba(207,232,221,.25);box-shadow:0 0 0 55px rgba(207,232,221,.05),0 0 0 115px rgba(207,232,221,.04);pointer-events:none}
-.hero-in{position:relative;z-index:1;display:grid;gap:32px;padding:52px 0 48px}
-@media(min-width:920px){.hero-in{grid-template-columns:1.5fr .85fr;padding:72px 0 64px;gap:52px}}
+.hero-in{position:relative;z-index:1;display:grid;gap:32px;padding:52px 20px 48px}
+@media(min-width:920px){.hero-in{grid-template-columns:1.5fr .85fr;padding:72px 20px 64px;gap:52px}}
 .eyebrow{font-family:ui-monospace,monospace;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#9fd8c6;margin:0 0 14px}
 h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.02;letter-spacing:-.02em;margin:0 0 16px;max-width:15ch}
 h1 .hl{color:var(--amber)}
@@ -127,8 +131,16 @@ footer a{font-weight:650}
 @media print{header,.hero .ctas,.actions,.no-print{display:none!important}body{background:#fff}section{padding:18px 0}.panel,.step,.price-card{break-inside:avoid}}
 </style>
 <style id="redesign-e">/* Batch E Clinical Radar — original */
- :root{--re-bg:#062b29;--re-panel:#0b3b39;--re-ink:#f2fbf7;--re-mut:#b7d8cf;--re-a:#e9a13b;--re-b:#2dd4bf;--re-line:#1d5a55}
- [data-theme="light"]{--re-bg:#f4f1e6;--re-panel:#fffdf4;--re-ink:#12312e;--re-mut:#5a6d66;--re-a:#b45309;--re-b:#0f766e;--re-line:#ddd3b8}
+ :root{--re-bg:#f4f1e6;--re-panel:#fffdf4;--re-ink:#12312e;--re-mut:#5a6d66;--re-a:#b45309;--re-b:#0f766e;--re-line:#ddd3b8}
+ [data-theme="dark"]{--re-bg:#062b29;--re-panel:#0b3b39;--re-ink:#f2fbf7;--re-mut:#b7d8cf;--re-a:#e9a13b;--re-b:#2dd4bf;--re-line:#1d5a55}
+ @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--re-bg:#062b29;--re-panel:#0b3b39;--re-ink:#f2fbf7;--re-mut:#b7d8cf;--re-a:#e9a13b;--re-b:#2dd4bf;--re-line:#1d5a55}}
+ /* Hero stays dark teal in both themes, so its text keeps light-on-teal colours. */
+ .hero{--re-ink:#f2fbf7;--re-mut:#cfe8dd;--re-a:#f2b04e;color:#f2fbf7}
+ .hero .eyebrow,.hero .hl{color:#f2b04e!important}
+ .hero .btn-amber{background:#e9a13b!important;color:#231400!important}
+ .hero .re-art{color:#f2fbf7}
+ .hero .re-art figcaption{color:#cfe8dd}
+ input::placeholder,textarea::placeholder{color:var(--muted);opacity:1}
  body{background:radial-gradient(700px 420px at 10% 0,color-mix(in srgb,var(--re-b) 20%,transparent),transparent 60%),repeating-linear-gradient(0deg,transparent 0 31px,color-mix(in srgb,var(--re-line) 35%,transparent) 31px 32px),var(--re-bg)!important;color:var(--re-ink)!important}
  h1{font-size:clamp(2.3rem,6.5vw,4.4rem)!important;line-height:1.02!important;letter-spacing:-.04em}.hl{color:var(--re-a)!important}
  .eyebrow{letter-spacing:.2em;text-transform:uppercase;color:var(--re-a)!important;font-weight:800}
@@ -144,6 +156,10 @@ footer a{font-weight:650}
 @keyframes reIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media(max-width:640px){.re-art{margin:1.1rem 0}h1{max-width:none}}
 @media(prefers-reduced-motion:reduce){.re-art{animation:none}*{transition:none!important;scroll-behavior:auto!important}}
+ .btn-amber{color:#fff!important}
+ [data-theme="dark"] .btn-amber{color:#231400!important}
+ @media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn-amber{color:#231400!important}}
+ .hero .btn-amber{color:#231400!important}
 html{scroll-behavior:smooth}
 </style></head>
 <body>
@@ -389,12 +405,19 @@ var answers={};
 try{answers=JSON.parse(localStorage.getItem("audit-answers")||"{}");}catch(e){answers={};}
 
 /* Theme */
+function syncThemeBtn(){
+  var cur=document.documentElement.dataset.theme;
+  if(!cur)cur=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";
+  $("themeBtn").setAttribute("aria-pressed",cur==="dark"?"true":"false");
+}
+syncThemeBtn();
 $("themeBtn").addEventListener("click",function(){
   var cur=document.documentElement.dataset.theme;
   if(!cur)cur=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";
   var next=cur==="dark"?"light":"dark";
   document.documentElement.dataset.theme=next;
   try{localStorage.setItem("audit-theme",next);}catch(e){}
+  syncThemeBtn();
 });
 
 /* Build questionnaire */
