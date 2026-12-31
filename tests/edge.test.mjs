@@ -1,0 +1,15 @@
+import assert from "node:assert";
+import { createRequire } from "node:module";
+const require = createRequire(import.meta.url);
+const L = require("../src/app.js");
+assert.equal(L.clampNumber(2000000), 1000000);
+assert.equal(L.clampNumber(-3), 0);
+assert.equal(L.clampNumber("abc"), 0);
+assert.deepEqual(L.sanitizeAnswers({ "0-0": 1000000, "0-1": -5, "0-2": "3", "0-3": "x", "9-9": 4 }), { "0-0": 4, "0-1": 0, "0-2": 3 });
+assert.deepEqual(L.sanitizeAnswers(null), {});
+assert.deepEqual(L.sanitizeAnswers([1, 2]), {});
+const r = L.computeScores({ "0-0": 999999 });
+assert.ok(Number.isFinite(r.overall) && r.overall <= 100);
+assert.equal(L.bandFor(1000000).label, "Exceptional");
+assert.equal(L.bandFor(-50).label, "Foundation gaps");
+console.log("ai-product-audit-scorecard edge tests passed");

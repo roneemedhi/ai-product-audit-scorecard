@@ -19,156 +19,16 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"AI Product Audit Scorecard","url":"https://audit.productbyronee.me/","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":[{"@type":"Offer","name":"Free score summary","price":"0","priceCurrency":"INR"},{"@type":"Offer","name":"Full audit report","price":"2999","priceCurrency":"INR"}],"author":{"@type":"Person","name":"Ronee Medhi","url":"https://productbyronee.me"}}
 </script>
-<script>
-(function(){try{var t=localStorage.getItem("audit-theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}})();
-</script>
-<style>
-:root{--bg:#f4f6f5;--surface:#fff;--surface2:#eef2f0;--ink:#12211f;--muted:#54655f;--line:#d8e0dc;--teal:#0b3b39;--teal2:#0f6a5f;--mint:#dff0e6;--amber:#e9a13b;--amber-ink:#231603;--coral:#c84b31;--green:#1d7a55;--shadow:0 18px 45px rgba(11,59,57,.10);--radius:18px}
-@media(prefers-color-scheme:dark){:root{--bg:#0c1514;--surface:#14201e;--surface2:#1a2926;--ink:#eef4f1;--muted:#a7b8b2;--line:#2a3d39;--teal:#0e2f2c;--teal2:#7fd1c0;--mint:#1d3a34;--coral:#ff9a7d;--green:#6fd3a3;--shadow:0 18px 45px rgba(0,0,0,.35)}}
-:root[data-theme="light"]{--bg:#f4f6f5;--surface:#fff;--surface2:#eef2f0;--ink:#12211f;--muted:#54655f;--line:#d8e0dc;--teal:#0b3b39;--teal2:#0f6a5f;--mint:#dff0e6;--coral:#c84b31;--green:#1d7a55;--shadow:0 18px 45px rgba(11,59,57,.10)}
-:root[data-theme="dark"]{--bg:#0c1514;--surface:#14201e;--surface2:#1a2926;--ink:#eef4f1;--muted:#a7b8b2;--line:#2a3d39;--teal:#0e2f2c;--teal2:#7fd1c0;--mint:#1d3a34;--coral:#ff9a7d;--green:#6fd3a3;--shadow:0 18px 45px rgba(0,0,0,.35)}
-*{box-sizing:border-box} .btn-amber{color:#fff!important}
- [data-theme="dark"] .btn-amber{color:#231400!important}
- @media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn-amber{color:#231400!important}}
- .hero .btn-amber{color:#231400!important}
-html{scroll-behavior:smooth}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
-a{color:inherit}button,input,select,textarea{font:inherit}
-.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
-.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
-:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
-header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;gap:16px;padding:12px 20px;flex-wrap:wrap}
-.brand{font-weight:900;text-decoration:none;font-size:1.02rem}.brand span{color:var(--teal2)}
-.nav nav{display:flex;gap:16px;margin-left:auto;flex-wrap:wrap}.nav nav a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.95rem}
-.theme-btn{min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font-weight:700}
-.hero{background:var(--teal);color:#eef6f2;overflow:hidden;position:relative}
-.hero::after{content:"";position:absolute;right:-150px;top:-150px;width:430px;height:430px;border-radius:50%;border:1px solid rgba(207,232,221,.25);box-shadow:0 0 0 55px rgba(207,232,221,.05),0 0 0 115px rgba(207,232,221,.04);pointer-events:none}
-.hero-in{position:relative;z-index:1;display:grid;gap:32px;padding:52px 20px 48px}
-@media(min-width:920px){.hero-in{grid-template-columns:1.5fr .85fr;padding:72px 20px 64px;gap:52px}}
-.eyebrow{font-family:ui-monospace,monospace;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#9fd8c6;margin:0 0 14px}
-h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.02;letter-spacing:-.02em;margin:0 0 16px;max-width:15ch}
-h1 .hl{color:var(--amber)}
-.lede{font-size:clamp(1.02rem,2.4vw,1.2rem);color:#cfe0da;max-width:56ch;margin:0 0 26px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;border:1px solid transparent;font-weight:750;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s;background:var(--surface2);color:var(--ink)}
-.btn:active{transform:translateY(1px)}
-.btn-amber{background:var(--amber);color:var(--amber-ink)}.btn-amber:hover{background:#f2b45c}
-.btn-ghost{background:transparent;color:#eef6f2;border-color:rgba(238,246,242,.45)}
-.btn-teal{background:var(--teal);color:#eef6f2}
-:root[data-theme="dark"] .btn-teal{background:#1d7a6b;color:#06231e}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn-teal{background:#1d7a6b;color:#06231e}}
-.btn-outline{background:transparent;border-color:var(--line);color:var(--ink)}
-.btn[disabled]{opacity:.45;cursor:not-allowed}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
-.byline{display:flex;gap:14px;border-top:1px solid rgba(238,246,242,.18);padding-top:20px;max-width:640px}
-.avatar{flex:0 0 auto;width:46px;height:46px;border-radius:50%;background:var(--amber);color:var(--amber-ink);display:grid;place-items:center;font-weight:900}
-.byline p{margin:0;color:#cfe0da;font-size:.95rem}.byline strong{color:#fff}.byline a{color:#9fd8c6;font-weight:650}
-.hero-card{background:rgba(238,246,242,.07);border:1px solid rgba(238,246,242,.16);border-radius:var(--radius);padding:22px;align-self:start}
-.hero-card h2{font-size:1rem;margin:0 0 14px;color:#fff}
-.mini-bar{display:grid;grid-template-columns:1fr auto;gap:6px 12px;font-size:.88rem;color:#cfe0da;margin-bottom:12px}
-.mini-track{grid-column:1/-1;height:8px;border-radius:99px;background:rgba(238,246,242,.15);overflow:hidden}
-.mini-fill{height:100%;border-radius:99px;background:var(--amber)}
-.hero-note{font-size:.85rem;color:#a9c6bb;margin:14px 0 0}
-section{padding:48px 0}
-h2.sec{font-size:clamp(1.55rem,4vw,2.2rem);letter-spacing:-.015em;line-height:1.12;margin:0 0 10px}
-.sec-lede{color:var(--muted);max-width:66ch;margin:0 0 26px}
-.steps{display:grid;gap:14px}@media(min-width:820px){.steps{grid-template-columns:repeat(3,1fr)}}
-.step,.panel,.price-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
-.step .num{font-family:ui-monospace,monospace;color:var(--teal2);font-weight:700;font-size:.85rem;letter-spacing:.1em}
-.step h3{margin:8px 0 6px}.step p{margin:0;color:var(--muted);font-size:.95rem}
-.layout{display:grid;gap:22px;align-items:start}
-@media(min-width:980px){.layout{grid-template-columns:1.55fr .9fr}.sticky{position:sticky;top:84px}}
-.meta-grid{display:grid;gap:12px;margin-bottom:8px}@media(min-width:640px){.meta-grid{grid-template-columns:1fr 1fr 1fr}}
-label.f{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px}
-input[type=text],input[type=email],select,textarea{width:100%;min-height:48px;padding:11px 13px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink)}
-textarea{min-height:110px;resize:vertical}
-.hint{color:var(--muted);font-size:.86rem}
-.progress-wrap{margin:18px 0 6px}
-.progress-track{height:12px;background:var(--surface2);border:1px solid var(--line);border-radius:99px;overflow:hidden}
-.progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--teal2),var(--amber));transition:width .3s}
-.progress-txt{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.9rem;color:var(--muted);margin-top:8px}
-.cat{border-top:1px solid var(--line);padding:24px 0 6px}
-.cat-head{display:flex;justify-content:space-between;gap:14px;align-items:baseline;flex-wrap:wrap}
-.cat-head h3{margin:0;font-size:1.18rem}.cat-score{font-family:ui-monospace,monospace;font-weight:700;color:var(--teal2)}
-.cat p.desc{color:var(--muted);margin:6px 0 14px;font-size:.95rem}
-.q{padding:14px 0;border-top:1px dashed var(--line)}
-.q:first-of-type{border-top:0}
-.q p{margin:0 0 10px;font-weight:600}
-.q.missing{background:color-mix(in srgb,var(--coral) 8%,transparent);border-radius:12px;padding-left:10px;padding-right:10px}
-.opts{display:flex;flex-wrap:wrap;gap:8px}
-.opt{position:relative}
-.opt input{position:absolute;opacity:0;inset:0;cursor:pointer}
-.opt span{display:inline-flex;align-items:center;min-height:44px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:.9rem;font-weight:600;cursor:pointer}
-.opt input:checked+span{background:var(--teal);color:#eef6f2;border-color:var(--teal)}
-:root[data-theme="dark"] .opt input:checked+span{background:#1d7a6b;color:#06231e}
-.opt input:focus-visible+span{outline:3px solid var(--amber);outline-offset:2px}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-.msg{margin-top:14px;font-weight:650}.msg.err{color:var(--coral)}.msg.ok{color:var(--green)}
-.dial-wrap{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
-.dial{width:150px;height:150px;flex:0 0 auto}
-.dial-num{font-size:2.6rem;font-weight:900;line-height:1}
-.band{font-weight:850;font-size:1.15rem;margin:4px 0}
-.bar-row{margin:14px 0}.bar-top{display:flex;justify-content:space-between;gap:12px;font-size:.93rem;font-weight:650}
-.track{height:10px;background:var(--surface2);border-radius:99px;overflow:hidden;margin-top:6px}
-.fill{height:100%;border-radius:99px;background:var(--teal2);transition:width .4s}
-.fill.low{background:var(--coral)}.fill.mid{background:var(--amber)}.fill.high{background:var(--green)}
-ul.tight{margin:8px 0;padding-left:20px}ul.tight li{margin:6px 0}
-.tag{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--mint);font-size:.8rem;font-weight:750;margin:2px 4px 2px 0}
-.pricing{display:grid;gap:16px}@media(min-width:860px){.pricing{grid-template-columns:1fr 1.15fr}}
-.price{font-size:2.3rem;font-weight:900;line-height:1.1}.price small{font-size:1rem;color:var(--muted);font-weight:650}
-.price-card.featured{border:2px solid var(--amber);box-shadow:var(--shadow)}
-.pay-steps{counter-reset:pay;margin:14px 0;padding:0;list-style:none}
-.pay-steps li{counter-increment:pay;padding:10px 0 10px 44px;position:relative;border-top:1px dashed var(--line)}
-.pay-steps li::before{content:counter(pay);position:absolute;left:0;top:8px;width:30px;height:30px;border-radius:50%;background:var(--teal);color:#eef6f2;display:grid;place-items:center;font-weight:800;font-size:.9rem}
-code.note{display:block;background:var(--surface2);border:1px dashed var(--line);border-radius:12px;padding:12px;margin:10px 0;word-break:break-word;font-size:.9rem}
-details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
-summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center}
-details p,details li{color:var(--muted)}
-footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--muted);font-size:.93rem}
-footer a{font-weight:650}
-@media(max-width:560px){.btn{width:100%}.ctas .btn,.actions .btn{flex:1 1 100%}.nav nav{display:none}}
-@media print{header,.hero .ctas,.actions,.no-print{display:none!important}body{background:#fff}section{padding:18px 0}.panel,.step,.price-card{break-inside:avoid}}
-</style>
-<style id="redesign-e">/* Batch E Clinical Radar — original */
- :root{--re-bg:#f4f1e6;--re-panel:#fffdf4;--re-ink:#12312e;--re-mut:#5a6d66;--re-a:#b45309;--re-b:#0f766e;--re-line:#ddd3b8}
- [data-theme="dark"]{--re-bg:#062b29;--re-panel:#0b3b39;--re-ink:#f2fbf7;--re-mut:#b7d8cf;--re-a:#e9a13b;--re-b:#2dd4bf;--re-line:#1d5a55}
- @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--re-bg:#062b29;--re-panel:#0b3b39;--re-ink:#f2fbf7;--re-mut:#b7d8cf;--re-a:#e9a13b;--re-b:#2dd4bf;--re-line:#1d5a55}}
- /* Hero stays dark teal in both themes, so its text keeps light-on-teal colours. */
- .hero{--re-ink:#f2fbf7;--re-mut:#cfe8dd;--re-a:#f2b04e;color:#f2fbf7}
- .hero .eyebrow,.hero .hl{color:#f2b04e!important}
- .hero .btn-amber{background:#e9a13b!important;color:#231400!important}
- .hero .re-art{color:#f2fbf7}
- .hero .re-art figcaption{color:#cfe8dd}
- input::placeholder,textarea::placeholder{color:var(--muted);opacity:1}
- body{background:radial-gradient(700px 420px at 10% 0,color-mix(in srgb,var(--re-b) 20%,transparent),transparent 60%),repeating-linear-gradient(0deg,transparent 0 31px,color-mix(in srgb,var(--re-line) 35%,transparent) 31px 32px),var(--re-bg)!important;color:var(--re-ink)!important}
- h1{font-size:clamp(2.3rem,6.5vw,4.4rem)!important;line-height:1.02!important;letter-spacing:-.04em}.hl{color:var(--re-a)!important}
- .eyebrow{letter-spacing:.2em;text-transform:uppercase;color:var(--re-a)!important;font-weight:800}
- .card,.band,.cat-head{background:var(--re-panel)!important;border:1px solid var(--re-line)!important;border-radius:20px!important;transition:transform .25s,box-shadow .25s}
- .card:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(0,0,0,.2)}
- .btn{border-radius:14px!important;transition:transform .2s}.btn:hover{transform:translateY(-2px) rotate(-.4deg)}
- .btn-amber{background:var(--re-a)!important;color:#231400!important}.dial-num{color:var(--re-a)!important}
- input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid var(--re-a)!important;outline-offset:3px}
- 
-.re-art{margin:1.6rem 0;max-width:680px;color:var(--re-ink);animation:reIn .7s ease both}
-.re-art svg{width:100%;height:auto;display:block}
-.re-art figcaption{font-size:.86rem;color:var(--re-mut);margin-top:.45rem;font-style:italic}
-@keyframes reIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@media(max-width:640px){.re-art{margin:1.1rem 0}h1{max-width:none}}
-@media(prefers-reduced-motion:reduce){.re-art{animation:none}*{transition:none!important;scroll-behavior:auto!important}}
- .btn-amber{color:#fff!important}
- [data-theme="dark"] .btn-amber{color:#231400!important}
- @media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn-amber{color:#231400!important}}
- .hero .btn-amber{color:#231400!important}
-html{scroll-behavior:smooth}
-</style></head>
+
+
+<script src="theme.js"></script><link rel="stylesheet" href="src/styles.css"></head>
 <body>
 <header><div class="wrap nav">
   <a class="brand" href="#top">AI Product Audit <span>Scorecard</span></a>
   <nav aria-label="Page">
     <a href="#scorecard">Scorecard</a><a href="#results">Results</a><a href="#pricing">Full report</a><a href="#faq">FAQ</a><a href="#policies">Policies</a>
   </nav>
-  <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle dark or light theme">◐ Theme</button>
+  <button class="theme-btn theme-toggle" id="themeBtn" type="button" aria-label="Toggle dark or light theme">◐ Theme</button>
 </div></header>
 
 <main id="top">
@@ -211,7 +71,7 @@ html{scroll-behavior:smooth}
   <div class="layout">
     <div class="panel">
       <div class="meta-grid">
-        <div><label class="f" for="productName">Product name (optional)</label><input type="text" id="productName" placeholder="e.g. Acme AI Copilot" autocomplete="off"></div>
+        <div><label class="f" for="productName">Product name (optional)</label><input type="text" id="productName" maxlength="120" placeholder="e.g. Acme AI Copilot" autocomplete="off"></div>
         <div><label class="f" for="productType">Product type</label>
           <select id="productType"><option>AI feature in an existing product</option><option>Standalone AI product</option><option>Internal AI tool / workflow</option><option>AI agent / automation</option><option>Still an idea / prototype</option></select></div>
         <div><label class="f" for="productStage">Stage</label>
@@ -296,9 +156,9 @@ html{scroll-behavior:smooth}
         <li><strong>Do not pay yet.</strong> Your audit is arranged only after written enquiry confirmation.</li>
         <li><strong>International (US$299):</strong> enquire first using the note below to confirm next steps in writing. Payments are paused, so do not pay a guessed converted amount or any amount yet.</li>
       </ol>
-      <div class="meta-grid" style="grid-template-columns:1fr 1fr">
-        <div><label class="f" for="buyerName">Your name</label><input type="text" id="buyerName" placeholder="Full name" autocomplete="name"></div>
-        <div><label class="f" for="buyerEmail">Your email</label><input type="email" id="buyerEmail" placeholder="you@company.com" autocomplete="email"></div>
+      <div class="meta-grid meta-grid-two">
+        <div><label class="f" for="buyerName">Your name</label><input type="text" id="buyerName" maxlength="100" placeholder="Full name" autocomplete="name"></div>
+        <div><label class="f" for="buyerEmail">Your email</label><input type="email" id="buyerEmail" maxlength="254" placeholder="you@company.com" autocomplete="email"></div>
       </div>
       <label class="f" for="enquiryNote" style="margin-top:12px">Your enquiry note (copy this exactly)</label>
       <code class="note" id="enquiryNote">AI Product Audit Scorecard — Full Report | Name: — | Email: — | Product: — | Score: complete the scorecard</code>
@@ -335,218 +195,9 @@ html{scroll-behavior:smooth}
   <p>Free summary is a self-assessment. Paid audit activation happens only after enquiry confirmation (payments paused; do not pay yet). No outcome guarantees.</p>
 </div></footer>
 
-<script>
-"use strict";
-var SCALE=["Not in place","Ad hoc","Partial","Mostly in place","Strong / evidenced"];
-var CATEGORIES=[
- {id:"value",name:"Problem & User Value",desc:"Is this solving a real, valuable problem for a defined user — with evidence?",
-  qs:["The target user and the painful problem are clearly defined and validated with real users.",
-      "You can state the user outcome the AI improves, and how you measure it.",
-      "Users choose the AI path over the old way without being forced or bribed.",
-      "You know which use cases the AI should NOT handle, and it declines or hands off gracefully."],
-  fix:"Interview 5 target users, write the one outcome metric the AI must move, and list explicit non-goals / hand-off cases."},
- {id:"data",name:"Data & Model Quality",desc:"Can you prove the model is good enough — and keep proving it as things change?",
-  qs:["You have a representative evaluation set (real inputs, expected outputs) that you re-run on changes.",
-      "Quality is measured per important segment/use case, not just as one average.",
-      "Training/retrieval data sources are known, permitted and kept fresh.",
-      "Hallucination / wrong-answer rates are measured and within a limit you have set."],
-  fix:"Build a 50–100 case eval set from real inputs, set a pass threshold, and re-run it before every model or prompt change."},
- {id:"workflow",name:"Workflow & UX",desc:"Does the AI fit how people actually work, with the right level of human control?",
-  qs:["The AI is embedded in the user's existing workflow, not a separate destination they must remember.",
-      "Users can review, edit, undo or override AI output easily.",
-      "Confidence, sources or reasoning are shown where the stakes require trust.",
-      "Empty, loading, error and low-confidence states are designed — not afterthoughts."],
-  fix:"Map the end-to-end workflow, add review/undo where output matters, and design the low-confidence and error states."},
- {id:"delivery",name:"Delivery & Reliability",desc:"Will it stay fast, available and affordable as usage grows?",
-  qs:["Latency and uptime are measured, with targets appropriate to the use case.",
-      "There is a fallback (smaller model, cached answer, human path) when the AI provider fails.",
-      "Cost per request / per user is tracked and unit economics work at expected scale.",
-      "Prompts, models and changes are versioned, tested and can be rolled back."],
-  fix:"Instrument latency, error rate and cost per request; add a provider-failure fallback and version every prompt/model change."},
- {id:"governance",name:"Governance, Risk & Trust",desc:"Are privacy, safety and accountability handled before a customer or regulator asks?",
-  qs:["You know what user data is sent to which AI provider, under what terms, and users are told.",
-      "Sensitive data is minimised/redacted and retention/deletion rules are defined.",
-      "Abuse, prompt-injection and harmful-output risks have been tested and mitigated.",
-      "A named owner is accountable for AI quality, incidents and user complaints."],
-  fix:"Document data flows and provider terms, minimise sensitive data, red-team the top abuse cases, and name an accountable owner."},
- {id:"commercial",name:"Commercial & Growth",desc:"Can this make or save money, and can you sell and support it?",
-  qs:["Pricing/packaging reflects the value delivered and covers AI costs with margin.",
-      "You can demo the value in under 2 minutes with a believable before/after.",
-      "Sales/support have answers for accuracy, privacy and 'what if it's wrong?' questions.",
-      "Adoption, retention and expansion of the AI feature are tracked separately."],
-  fix:"Check unit economics at real usage, build a 2-minute before/after demo, and track AI adoption and retention separately."}
-];
-function computeScores(answers){
-  var cats=CATEGORIES.map(function(c,ci){
-    var sum=0,n=0;
-    c.qs.forEach(function(_,qi){var v=answers[ci+"-"+qi];if(typeof v==="number"){sum+=v;n++;}});
-    return {id:c.id,name:c.name,answered:n,total:c.qs.length,score:n?Math.round(sum/(c.qs.length*4)*100):0,raw:sum};
-  });
-  var answered=cats.reduce(function(a,c){return a+c.answered;},0);
-  var totalQ=CATEGORIES.reduce(function(a,c){return a+c.qs.length;},0);
-  var raw=cats.reduce(function(a,c){return a+c.raw;},0);
-  var overall=answered?Math.round(raw/(totalQ*4)*100):0;
-  var sorted=cats.slice().sort(function(a,b){return b.score-a.score;});
-  return {overall:overall,answered:answered,total:totalQ,categories:cats,
-    strengths:sorted.slice(0,2),gaps:sorted.slice(-3).reverse(),band:bandFor(overall)};
-}
-function bandFor(s){
-  if(s>=90)return{label:"Exceptional",text:"Rare air. Keep evidencing quality and watch for complacency as you scale."};
-  if(s>=75)return{label:"Strong",text:"A credible, well-run AI product. Close the remaining gaps before they become scale problems."};
-  if(s>=60)return{label:"Developing",text:"Real foundations, real gaps. Prioritise the weakest categories before adding features."};
-  if(s>=40)return{label:"Emerging",text:"Promise, but proof is thin. Focus on evidence: users, evals and unit economics."};
-  return{label:"Foundation gaps",text:"High risk of building on sand. Fix problem, data and governance basics before scaling spend."};
-}
-if(typeof module!=="undefined"&&module.exports){module.exports={CATEGORIES:CATEGORIES,SCALE:SCALE,computeScores:computeScores,bandFor:bandFor};}
+<script src="src/app.js"></script>
 
-if(typeof document!=="undefined"){
-var $=function(id){return document.getElementById(id);};
-var answers={};
-try{answers=JSON.parse(localStorage.getItem("audit-answers")||"{}");}catch(e){answers={};}
-
-/* Theme */
-function syncThemeBtn(){
-  var cur=document.documentElement.dataset.theme;
-  if(!cur)cur=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";
-  $("themeBtn").setAttribute("aria-pressed",cur==="dark"?"true":"false");
-}
-syncThemeBtn();
-$("themeBtn").addEventListener("click",function(){
-  var cur=document.documentElement.dataset.theme;
-  if(!cur)cur=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";
-  var next=cur==="dark"?"light":"dark";
-  document.documentElement.dataset.theme=next;
-  try{localStorage.setItem("audit-theme",next);}catch(e){}
-  syncThemeBtn();
-});
-
-/* Build questionnaire */
-var catsEl=$("categories");
-CATEGORIES.forEach(function(c,ci){
-  var sec=document.createElement("div");sec.className="cat";
-  var head='<div class="cat-head"><h3>'+(ci+1)+". "+c.name+'</h3><span class="cat-score" id="catScore-'+ci+'">—</span></div><p class="desc">'+c.desc+"</p>";
-  sec.innerHTML=head;
-  c.qs.forEach(function(q,qi){
-    var key=ci+"-"+qi;
-    var div=document.createElement("div");div.className="q";div.id="q-"+key;
-    var opts=SCALE.map(function(label,v){
-      return '<label class="opt"><input type="radio" name="q-'+key+'" value="'+v+'"'+(answers[key]===v?" checked":"")+'><span>'+v+" · "+label+"</span></label>";
-    }).join("");
-    div.innerHTML="<p>"+q+'</p><div class="opts" role="radiogroup" aria-label="'+c.name+" question "+(qi+1)+'">'+opts+"</div>";
-    sec.appendChild(div);
-  });
-  catsEl.appendChild(sec);
-});
-catsEl.addEventListener("change",function(e){
-  if(e.target.type!=="radio")return;
-  var key=e.target.name.slice(2);
-  answers[key]=parseInt(e.target.value,10);
-  var qEl=$("q-"+key);if(qEl)qEl.classList.remove("missing");
-  save();update();
-});
-function save(){try{localStorage.setItem("audit-answers",JSON.stringify(answers));
-  localStorage.setItem("audit-meta",JSON.stringify({name:$("productName").value,type:$("productType").value,stage:$("productStage").value}));}catch(e){}}
-try{var meta=JSON.parse(localStorage.getItem("audit-meta")||"null");
-  if(meta){$("productName").value=meta.name||"";if(meta.type)$("productType").value=meta.type;if(meta.stage)$("productStage").value=meta.stage;}}catch(e){}
-["productName","productType","productStage"].forEach(function(id){$(id).addEventListener("input",function(){save();updateNote();});});
-
-function summaryText(r){
-  var name=$("productName").value.trim()||"My AI product";
-  var lines=["AI PRODUCT AUDIT SCORECARD — FREE SUMMARY","Product: "+name+" ("+$("productType").value+", "+$("productStage").value+")",
-    "Overall score: "+r.overall+"/100 — "+r.band.label,"","Category scores:"];
-  r.categories.forEach(function(c){lines.push("- "+c.name+": "+c.score+"/100");});
-  lines.push("","Strongest areas: "+r.strengths.map(function(c){return c.name+" ("+c.score+")";}).join(", "));
-  lines.push("Priority gaps: "+r.gaps.map(function(c){return c.name+" ("+c.score+")";}).join(", "));
-  lines.push("","Next 30 days:");
-  r.gaps.forEach(function(c,i){var cat=CATEGORIES.filter(function(x){return x.id===c.id;})[0];lines.push((i+1)+". "+c.name+": "+cat.fix);});
-  lines.push("","Self-assessment via audit.productbyronee.me — directional guidance, no outcome guarantees.");
-  lines.push("Full audit report (₹2,999 / US$299 international): enquiry only, payments paused — email ronee@productbyronee.me, LinkedIn or productbyronee.me. Do not pay yet.");
-  return lines.join("\n");
-}
-function update(){
-  var r=computeScores(answers);
-  $("progressFill").style.width=(r.answered/r.total*100)+"%";
-  $("progressTxt").textContent=r.answered+" of "+r.total+" answered";
-  $("liveScore").textContent=r.answered?("Live score: "+r.overall+"/100 ("+r.band.label+")"):"Answer to see your live score";
-  r.categories.forEach(function(c,i){$("catScore-"+i).textContent=c.answered?c.score+"/100":"—";});
-  if(r.answered===r.total){renderResults(r);}else{$("resultsBody").hidden=true;$("resultsEmpty").hidden=false;}
-  updateNote(r);
-  return r;
-}
-function renderResults(r){
-  $("resultsEmpty").hidden=true;$("resultsBody").hidden=false;
-  $("overallScore").textContent=r.overall;$("dialText").textContent=r.overall;
-  $("dialArc").style.strokeDashoffset=(326.7*(1-r.overall/100)).toFixed(1);
-  $("bandLabel").textContent=r.band.label;$("bandText").textContent=r.band.text;
-  $("catBars").innerHTML=r.categories.map(function(c){
-    var cls=c.score<45?"low":(c.score<70?"mid":"high");
-    return '<div class="bar-row"><div class="bar-top"><span>'+c.name+'</span><span>'+c.score+'/100</span></div><div class="track"><div class="fill '+cls+'" style="width:'+c.score+'%"></div></div></div>';
-  }).join("");
-  $("strengths").innerHTML=r.strengths.map(function(c){return "<li><strong>"+c.name+"</strong> — "+c.score+"/100. Keep the evidence current as you scale.</li>";}).join("");
-  $("gaps").innerHTML=r.gaps.map(function(c){var cat=CATEGORIES.filter(function(x){return x.id===c.id;})[0];
-    return "<li><strong>"+c.name+"</strong> — "+c.score+"/100. "+cat.fix+"</li>";}).join("");
-  $("next30").innerHTML=r.gaps.map(function(c){var cat=CATEGORIES.filter(function(x){return x.id===c.id;})[0];
-    return "<li><strong>Week focus — "+c.name+":</strong> "+cat.fix+"</li>";}).join("");
-}
-$("resultsBtn").addEventListener("click",function(){
-  var r=computeScores(answers),msg=$("formMsg");
-  if(r.answered<r.total){
-    msg.className="msg err";msg.textContent="Please answer all "+r.total+" questions ("+(r.total-r.answered)+" remaining) for an accurate score.";
-    for(var ci=0;ci<CATEGORIES.length;ci++){for(var qi=0;qi<4;qi++){var key=ci+"-"+qi;
-      if(typeof answers[key]!=="number"){var el=$("q-"+key);el.classList.add("missing");el.scrollIntoView({behavior:"smooth",block:"center"});ci=CATEGORIES.length;break;}}}
-    return;
-  }
-  msg.className="msg ok";msg.textContent="Done — your score is "+r.overall+"/100 ("+r.band.label+"). See your results and free summary.";
-  renderResults(r);$("results").scrollIntoView({behavior:"smooth",block:"start"});
-});
-$("sampleBtn").addEventListener("click",function(){
-  var sample=[3,2,2,1, 2,1,3,1, 3,3,2,2, 2,1,2,3, 1,2,1,2, 2,3,1,1],i=0;
-  CATEGORIES.forEach(function(c,ci){c.qs.forEach(function(_,qi){answers[ci+"-"+qi]=sample[i++];});});
-  document.querySelectorAll('#categories input[type="radio"]').forEach(function(inp){
-    inp.checked=answers[inp.name.slice(2)]===parseInt(inp.value,10);});
-  save();var r=update();
-  $("formMsg").className="msg ok";$("formMsg").textContent="Sample answers loaded — score "+r.overall+"/100. Replace them with your real answers.";
-  $("results").scrollIntoView({behavior:"smooth",block:"start"});
-});
-$("resetBtn").addEventListener("click",function(){
-  answers={};document.querySelectorAll('#categories input[type="radio"]').forEach(function(i){i.checked=false;});
-  document.querySelectorAll(".q.missing").forEach(function(el){el.classList.remove("missing");});
-  save();update();$("formMsg").textContent="";
-});
-function copyText(text,msgEl,okText){
-  function done(){msgEl.className="msg ok";msgEl.textContent=okText;}
-  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){fallback();});}
-  else fallback();
-  function fallback(){var ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();
-    try{document.execCommand("copy");done();}catch(e){msgEl.className="msg err";msgEl.textContent="Copy failed — select the text manually.";}
-    document.body.removeChild(ta);}
-}
-$("copyBtn").addEventListener("click",function(){copyText(summaryText(computeScores(answers)),$("copyMsg"),"Free summary copied — paste it anywhere.");});
-$("downloadBtn").addEventListener("click",function(){
-  var blob=new Blob([summaryText(computeScores(answers))],{type:"text/plain"});
-  var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="ai-product-audit-summary.txt";a.click();
-  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
-});
-$("printBtn").addEventListener("click",function(){window.print();});
-
-/* Enquiry note */
-function updateNote(r){
-  r=r||computeScores(answers);
-  var name=$("buyerName").value.trim()||"—",email=$("buyerEmail").value.trim()||"—";
-  var product=$("productName").value.trim()||"—";
-  var score=r.answered===r.total?(r.overall+"/100 ("+r.band.label+")"):"complete the scorecard";
-  $("enquiryNote").textContent="AI Product Audit Scorecard — Full Report | Name: "+name+" | Email: "+email+" | Product: "+product+" | Score: "+score;
-}
-["buyerName","buyerEmail"].forEach(function(id){$(id).addEventListener("input",function(){updateNote();});});
-$("copyNoteBtn").addEventListener("click",function(){
-  var email=$("buyerEmail").value.trim();
-  if(email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){$("noteMsg").className="msg err";$("noteMsg").textContent="That email looks incomplete — check it so your report can reach you.";return;}
-  copyText($("enquiryNote").textContent,$("noteMsg"),"Enquiry note copied. Paste it into your enquiry email about ₹2,999. Do not pay yet.");
-});
-update();
-}
-</script>
 <script src="https://auth.productbyronee.me/admin-check.js"></script>
-<section data-payments-fail-closed="2026-12-18" aria-label="Payments paused, enquiry only" style="max-width:880px;margin:28px auto;padding:20px;border:2px solid currentColor;border-radius:16px;line-height:1.55"><h2 style="margin:0 0 8px">Payments paused — enquiry only</h2><p style="margin:0 0 10px">Do not pay for AI Product Audit Scorecard (₹2,999 full audit report (US$299 international enquiry)) right now. Paid options are enquiry only until fixed payment links are verified. The free mode on this page is unchanged. Existing buyers: your existing entitlement / activation code (where shown on this page) still works as before; do not pay again.</p><p style="margin:0"><a href="mailto:ronee@productbyronee.me?subject=Enquiry%3A%20AI%20Product%20Audit%20Scorecard%20%E2%80%94%20%E2%82%B92%2C999%20full%20audit%20report%20%28US%24299%20international%20enquiry%29&amp;body=Hi%20Ronee%2C%0A%0AI%20would%20like%20to%20enquire%20about%20AI%20Product%20Audit%20Scorecard%20%28%E2%82%B92%2C999%20full%20audit%20report%20%28US%24299%20international%20enquiry%29%29.%20Please%20share%20next%20steps.%20I%20understand%20this%20is%20enquiry%20only%20right%20now%20and%20I%20should%20not%20pay%20yet.%0A%0AName%3A%0AEmail%3A%0ADetails%3A">Enquire by email: ronee@productbyronee.me</a> · <a href="https://www.linkedin.com/in/roneemedhi" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://productbyronee.me" target="_blank" rel="noopener">productbyronee.me</a></p></section>
+<section class="payments-paused" data-payments-fail-closed="2026-12-18" aria-label="Payments paused, enquiry only"><h2>Payments paused — enquiry only</h2><p>Do not pay for AI Product Audit Scorecard (₹2,999 full audit report (US$299 international enquiry)) right now. Paid options are enquiry only until fixed payment links are verified. The free mode on this page is unchanged. Existing buyers: your existing entitlement / activation code (where shown on this page) still works as before; do not pay again.</p><p><a href="mailto:ronee@productbyronee.me?subject=Enquiry%3A%20AI%20Product%20Audit%20Scorecard%20%E2%80%94%20%E2%82%B92%2C999%20full%20audit%20report%20%28US%24299%20international%20enquiry%29&amp;body=Hi%20Ronee%2C%0A%0AI%20would%20like%20to%20enquire%20about%20AI%20Product%20Audit%20Scorecard%20%28%E2%82%B92%2C999%20full%20audit%20report%20%28US%24299%20international%20enquiry%29%29.%20Please%20share%20next%20steps.%20I%20understand%20this%20is%20enquiry%20only%20right%20now%20and%20I%20should%20not%20pay%20yet.%0A%0AName%3A%0AEmail%3A%0ADetails%3A">Enquire by email: ronee@productbyronee.me</a> · <a href="https://www.linkedin.com/in/roneemedhi" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://productbyronee.me" target="_blank" rel="noopener">productbyronee.me</a></p></section>
 </body>
 </html>
